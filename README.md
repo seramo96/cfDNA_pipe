@@ -35,7 +35,7 @@ and position analysis.
 
 ## Usage
 1. Clone the repository and update the full paths in `config.yaml`.
-2. Submit the launcher script to an LSF cluster: `bsub < run.sh`
+2. Run the Snakemake script: `sh snakemake_run.sh`
    Snakemake submits each step as its own LSF job through DRMAA (up to 24 at a time),
    using the threads and memory set in each rule, with per-job logs in `logs/`.
 
