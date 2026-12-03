@@ -44,6 +44,5 @@ Linux, an LSF cluster with DRMAA, Snakemake (version 7 or earlier, since `--drma
 was removed in Snakemake 8), Cutadapt, Bowtie2, samtools, bedtools, Perl
 
 ## Credits
-Snakemake workflow, rules, and shell steps by Stephanie Eramo.
+Snakemake workflow, rules, and shell steps by Stephanie Eramo and Ramachandran Lab, CU Anschutz
 `bedpe2bed.pl` and `uniq_STDOUT.pl` written by Srinivas Ramachandran
-(Ramachandran Lab, CU Anschutz).
